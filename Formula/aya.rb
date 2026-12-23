@@ -1,28 +1,28 @@
 class Aya < Formula
   desc "Manage AYA profiles, files and custom sites"
   homepage "https://aya.is"
-  version "0.2.0"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/eser/aya.is/releases/download/aya-cli-v0.2.0/aya-darwin-arm64.tar.gz"
-      sha256 "56eef43b2ed7ad1c85bea12ae51bd91ce573ea9131145406c334df98c613662c"
+      url "https://github.com/eser/aya.is/releases/download/aya-cli-v0.3.0/aya-darwin-arm64.tar.gz"
+      sha256 "39d7a5cdb5b1c4089a252998a6a030dce8df55c29489e30b987d5fb92fe6d6e8"
     end
     on_intel do
-      url "https://github.com/eser/aya.is/releases/download/aya-cli-v0.2.0/aya-darwin-x64.tar.gz"
-      sha256 "43ed235594fabe727d3e1688e5e119ae5056658b3aea1107fa105eae599110c1"
+      url "https://github.com/eser/aya.is/releases/download/aya-cli-v0.3.0/aya-darwin-x64.tar.gz"
+      sha256 "fc7cdff5f701d46e8f66e1b9ffb80cac50a716c4a0319385726a2220ca875281"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/eser/aya.is/releases/download/aya-cli-v0.2.0/aya-linux-arm64.tar.gz"
-      sha256 "539c99478e8cdb1038450ccec4d8d7b23b8e8268fbfbbc693dca1c4a96e03f68"
+      url "https://github.com/eser/aya.is/releases/download/aya-cli-v0.3.0/aya-linux-arm64.tar.gz"
+      sha256 "495fa04389017368aaff8debf3add5793107fca3037c61598637fd8d953f05aa"
     end
     on_intel do
-      url "https://github.com/eser/aya.is/releases/download/aya-cli-v0.2.0/aya-linux-x64.tar.gz"
-      sha256 "e053b80da4537812ff94976fa13f25195927e82f5851bc2c3693ab4c57c85d1c"
+      url "https://github.com/eser/aya.is/releases/download/aya-cli-v0.3.0/aya-linux-x64.tar.gz"
+      sha256 "e60eb569f633b57d8f80a5b54428acdaeaf9ef3adbb4b691891258249b55abe5"
     end
   end
 
